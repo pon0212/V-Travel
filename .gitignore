@@ -1,0 +1,68 @@
+# .NET
+[Bb]in/
+[Oo]bj/
+[Tt]est[Rr]esults/
+*.user
+*.userosscache
+*.sln.docstates
+
+# Visual Studio
+.vs/
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.opensdf
+*.sdf
+*.cache
+*.pcb
+*.pcc
+*.opendb
+*.db
+
+# Secrets
+.env
+*.usersettings
+
+# WPF
+*.g.cs
+*.g.i.cs
+*.l.cs
+
+# User-specific files
+*.rsuser
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+crash.txt
+database.sql
+*.txt
+database.sql
+/tmpbuild
+/.codex-temp
+tasks/seed_tour_ratings.ps1
+tasks/todo.md
+/VietTravel.UI/artifacts
+/VietTravel.Core/artifacts
+/VietTravel.Data/artifacts
+InnoSetupOutput/VietTravel_Setup.exe
+update_database.sql
+update_ratings.sql
+VietTravel_Install.iss
+tasks/todo.md
+README.md
+crash.txt
+crash.txt
+*.md
+*.md
